@@ -1,0 +1,26 @@
+{
+    "user":{
+    "username": "admin",
+    "password": "admin123"
+            },
+    "urls": {
+        "dashboard": "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+        "admin": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/saveSystemUser/57",
+        "recruit":"https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate/29",
+        "Pim":"https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList"
+            },
+    "addEmployee":{
+        "firstname":"Prasun",
+        "lastname":"Sharma",
+        "middlename":"M",
+        "eid":"304"
+             },
+    "searchAdmin":{
+        "searchword":"John",
+        "Employeename":"John David Doe"
+                    },
+    "searchRecruit":{
+        "Jobtitle":"Payroll Administrator",
+        "Date":"2024-02-01"
+    }
+}
